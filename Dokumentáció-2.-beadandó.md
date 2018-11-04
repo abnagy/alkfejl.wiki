@@ -59,3 +59,8 @@ Az alkalmazás egy család pénzügyeit tudja kezelni. A bevételek és kiadáso
 
 ### 3.2 UML-diagram
 
+![UML Diagram](https://github.com/abnagy/alkfejl/blob/master/uml.png)
+
+## 4. Tervezés
+
+### 4.1 Struktúra
