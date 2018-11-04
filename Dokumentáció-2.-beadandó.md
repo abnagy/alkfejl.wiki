@@ -63,4 +63,22 @@ Az alkalmazás egy család pénzügyeit tudja kezelni. A bevételek és kiadáso
 
 ## 4. Tervezés
 
-### 4.1 Struktúra
+### 4.1 Oldaltérkép
+
+1. Bejelentkezés
+2. Bejelentkezett adminisztrátor funkciói
+  - Összes tranzakció megtekintése
+  - Tranzakciók módosítása
+  - Tranzakciók törlése
+  - Tranzakció felvétele
+3. Bejelentkezett felhasználó funkciói
+  - Saját tranzakciók megtekintése
+  - Saját tranzakciók módosítása
+  - Saját tranzakciók törlése
+  - Saját tranzakciók felvétele
+(Minden felhasználó és adminisztrátor az új tranzakciók felvételekor fel tud venni új típusokat, üzeneteket.)
+
+### 4.2 Végpontok
+
+- **GET/** Főoldal
+- **GET/** 
