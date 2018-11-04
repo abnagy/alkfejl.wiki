@@ -88,6 +88,7 @@ Az alkalmazás egy család pénzügyeit tudja kezelni. A bevételek és kiadáso
 - **GET/transactions/id** _Tranzakciók ID alapján történő listázása_
 - **POST/transactions** _Új tranzakció felvétele_
 - **PUT/transactions/id** _Meglévő tranzakció ID alapján történő szerkesztése_
+  - Megkeresi az adott ID-t a tranzakciók listájában és ha megtalálta akkor elmenti a rá vonatkozó változtatásokat, ha pedig nem talál olyan ID-t, akkor visszatér NotFound-dal.
 - **DELETE/transactions/id** _Meglévő tranzakció ID alapján történő törlése_
 - **GET/transactions/id/messages** _Tranzakciókhoz tartozó üzenetek listája ID alapján_
 - **POST/transactions/id/messages** _Tranzakciókhoz tartozó üzenet hozzáadása ID alapján_
@@ -112,5 +113,5 @@ Az alkalmazás egy család pénzügyeit tudja kezelni. A bevételek és kiadáso
 - Adminisztrátor
 ![admin](https://github.com/abnagy/alkfejl/blob/master/admin.png)
 - Felhasználó
-
+https://github.com/abnagy/alkfejl/blob/master/user.png
 
