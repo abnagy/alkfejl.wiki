@@ -107,5 +107,10 @@ Az alkalmazás egy család pénzügyeit tudja kezelni. A bevételek és kiadáso
 - **PUT/messages/id** _Üzenetek szerkesztése ID alapján_
 - **DELETE/messages/id** _Üzenetek törlése ID alapján_
 
-### 4.3 
+### 4.3 Felhasználói modell
+
+- Adminisztrátor
+![admin](https://github.com/abnagy/alkfejl/blob/master/admin.png)
+- Felhasználó
+
 
