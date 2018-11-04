@@ -56,3 +56,6 @@ Az alkalmazás egy család pénzügyeit tudja kezelni. A bevételek és kiadáso
 - User
 - Type
 - Message
+
+### 3.2 UML-diagram
+
