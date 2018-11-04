@@ -106,3 +106,6 @@ Az alkalmazás egy család pénzügyeit tudja kezelni. A bevételek és kiadáso
 - **POST/messages** _Üzenetek hozzáadása_
 - **PUT/messages/id** _Üzenetek szerkesztése ID alapján_
 - **DELETE/messages/id** _Üzenetek törlése ID alapján_
+
+### 4.3 
+
