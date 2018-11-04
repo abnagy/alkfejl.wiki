@@ -113,5 +113,5 @@ Az alkalmazás egy család pénzügyeit tudja kezelni. A bevételek és kiadáso
 - Adminisztrátor
 ![admin](https://github.com/abnagy/alkfejl/blob/master/admin.png)
 - Felhasználó
-https://github.com/abnagy/alkfejl/blob/master/user.png
+![user](https://github.com/abnagy/alkfejl/blob/master/user.png)
 
