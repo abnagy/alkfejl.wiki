@@ -80,5 +80,29 @@ Az alkalmazás egy család pénzügyeit tudja kezelni. A bevételek és kiadáso
 
 ### 4.2 Végpontok
 
-- **GET/** Főoldal
-- **GET/** 
+- **GET/** _Főoldal_
+- **POST/register** _Regisztráció_
+- **POST/login** _Bejelentkezés_
+- **_TRANZAKCIÓK_**
+- **GET/transactions** _Tranzakciók listája_
+- **GET/transactions/id** _Tranzakciók ID alapján történő listázása_
+- **POST/transactions** _Új tranzakció felvétele_
+- **PUT/transactions/id** _Meglévő tranzakció ID alapján történő szerkesztése_
+- **DELETE/transactions/id** _Meglévő tranzakció ID alapján történő törlése_
+- **GET/transactions/id/messages** _Tranzakciókhoz tartozó üzenetek listája ID alapján_
+- **POST/transactions/id/messages** _Tranzakciókhoz tartozó üzenet hozzáadása ID alapján_
+- **GET/transactions/id/types** _Tranzakciókhoz tartozó típusok listája ID alapján_
+- **POST/transactions/id/types** _Tranzakciókhoz tartozó típus hozzáadása ID alapján_
+- **PUT/transactions/id/types** _Tranzakciókhoz tartozó típusszerkesztése ID alapján_
+- **_TÍPUSOK_**
+- **GET/types** _Típusok listája_
+- **GET/types/id** _Típusok listája ID alapján_
+- **POST/types** _Típusok hozzáadása_
+- **PUT/types/id** _Típusok szerkesztése ID alapján_
+- **DELETE/types/id** _Típusok törlése ID alapján_
+- **_ÜZENETEK_**
+- **GET/messages** _Üzenetek listája_
+- **GET/messages/id** _Üzenetek listája ID alapján_
+- **POST/messages** _Üzenetek hozzáadása_
+- **PUT/messages/id** _Üzenetek szerkesztése ID alapján_
+- **DELETE/messages/id** _Üzenetek törlése ID alapján_
